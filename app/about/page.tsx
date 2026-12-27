@@ -39,7 +39,7 @@ export default function AboutPage() {
         </h1>
       </div>
 
-      <div className="mt-8 max-w-[555px] font-['Archivo',sans-serif] text-[24px] font-semibold leading-[30px] text-black lg:absolute lg:left-[18px] lg:top-[109px] lg:mt-0 lg:h-[601px]">
+      <div className="mt-8 max-w-[555px] font-['Archivo',sans-serif] text-[24px] font-normal leading-[30px] text-black lg:absolute lg:left-[18px] lg:top-[109px] lg:mt-0 lg:h-[601px]">
         <p className="mb-[30px]">
           Strong opinions, loosely held. Scrappy. Curious.
         </p>
