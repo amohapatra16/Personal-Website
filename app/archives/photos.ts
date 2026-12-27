@@ -51,7 +51,7 @@ export const archivePhotos: ArchivePhoto[] = [
   { id: "04", src: "/archives/P1030261.JPG", alt: "Archive frame 04", color: "#a3a3a3", placement: "band1-strip", mobileAspect: "aspect-[16/9]" },
   { id: "05", src: "/archives/P1030241.JPG", alt: "Archive frame 05", color: "#a3a3a3", placement: "band2-portrait", mobileAspect: "aspect-[3/4]" },
   { id: "06", src: "/archives/IMG_4755.jpg", alt: "Archive frame 06", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
-  { id: "07", src: "/archives/IMG-2627-2.jpeg", alt: "Archive frame 07", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "07", src: "/archives/vsco_080416.jpg", alt: "Archive frame 07", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
   { id: "08", src: "/archives/mail.google.jpg", alt: "Archive frame 08", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
   { id: "09", src: "/archives/IMG-2627.jpeg", alt: "Archive frame 09", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
   { id: "10", src: "/archives/IMG-2640.jpeg", alt: "Archive frame 10", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
