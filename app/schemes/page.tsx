@@ -81,7 +81,7 @@ function ProjectCard({ item }: { item: SchemeItem }) {
               rel="noreferrer"
               aria-label={`${item.title} on GitHub`}
               title="GitHub"
-              className="inline-flex h-9 w-9 items-center justify-center border-[2px] border-black bg-[#261d11] text-[#f7f6f2] transition-colors hover:bg-[#777777] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a6290d]"
+              className="inline-flex h-9 w-9 items-center justify-center border-[2px] border-black bg-[#261d11] text-[#f7f6f2] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a6290d]"
             >
               <GitHubIcon />
             </a>
