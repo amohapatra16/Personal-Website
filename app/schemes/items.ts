@@ -80,8 +80,8 @@ export const miscellaneous: MiscItem[] = [
   {
     id: "03",
     slug: "misc-03",
-    title: "Misc 03",
-    description: "Tinkering here… more to come.",
+    title: "Good Birthdays and Bad Birthdays",
+    description: "What makes for a good birthdate?",
     accent: "#a6290d",
   },
 ];
