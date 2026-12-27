@@ -47,6 +47,7 @@ export interface ArchivePhoto {
 export const archivePhotos: ArchivePhoto[] = [
   {
     id: "01",
+    src: "/archives/P1030451.JPG",
     alt: "Archive frame 01",
     color: "#333333",
     labelTone: "light",
@@ -57,6 +58,7 @@ export const archivePhotos: ArchivePhoto[] = [
   },
   {
     id: "02",
+    src: "/archives/P1030294.JPG",
     alt: "Archive frame 02",
     color: "#e5e1d6",
     labelTone: "dark",
@@ -65,6 +67,7 @@ export const archivePhotos: ArchivePhoto[] = [
   },
   {
     id: "03",
+    src: "/archives/P1030288-1.JPG",
     alt: "Archive frame 03",
     color: "#828282",
     labelTone: "light",
@@ -73,6 +76,7 @@ export const archivePhotos: ArchivePhoto[] = [
   },
   {
     id: "04",
+    src: "/archives/P1030261.JPG",
     alt: "Archive frame 04",
     color: "#f2c94c",
     labelTone: "dark",
@@ -81,6 +85,7 @@ export const archivePhotos: ArchivePhoto[] = [
   },
   {
     id: "05",
+    src: "/archives/P1030241.JPG",
     alt: "Archive frame 05",
     color: "#a6290d",
     labelTone: "light",
