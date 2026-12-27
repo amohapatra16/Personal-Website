@@ -5,7 +5,7 @@ export const posts = [
     articleLabel: "Article One",
     title: "Sample 1",
     subtitle: "Ipsum.",
-    color: "bg-[#828282]",
+    color: "bg-[#a6290d]",
   },
   {
     slug: "Sample-two",
@@ -13,7 +13,7 @@ export const posts = [
     articleLabel: "Article Two",
     title: "Sample 2",
     subtitle: "Ipsum.",
-    color: "bg-[#333333]",
+    color: "bg-[#f2b705]",
   },
   {
     slug: "Sample-three",
@@ -21,7 +21,7 @@ export const posts = [
     articleLabel: "Article Three",
     title: "Sample 3",
     subtitle: "Ipsum.",
-    color: "bg-[#f2c94c]",
+    color: "bg-[#2f80ed]",
   },
 ];
 

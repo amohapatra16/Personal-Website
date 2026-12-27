@@ -39,7 +39,7 @@ export default function WritingPage() {
             <article>
               <div
                 aria-hidden="true"
-                className={`aspect-[1.24835] w-full ${post.color}`}
+                className={`aspect-[1.24835] w-full border-[3px] border-black ${post.color}`}
               />
               <p className="mt-5 text-center font-['Archivo',sans-serif] text-[16px] font-normal leading-[23px] tracking-[0.3px] text-[#211f1a]">
                 {post.label}
