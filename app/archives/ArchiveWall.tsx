@@ -1,98 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import type { ArchivePhoto, ArchivePlacement } from "./photos";
+import type { ArchivePhoto } from "./photos";
 
 interface ArchiveWallProps {
   photos: ArchivePhoto[];
-}
-
-const desktopPlacementClasses: Record<ArchivePlacement, string> = {
-  // Band 1 (rows 1–3, 12 cols)
-  "band1-feature": "lg:col-start-1 lg:col-span-6 lg:row-start-1 lg:row-span-3",
-  "band1-tall": "lg:col-start-7 lg:col-span-3 lg:row-start-1 lg:row-span-2",
-  "band1-right": "lg:col-start-10 lg:col-span-3 lg:row-start-2 lg:row-span-2",
-  "band1-strip": "lg:col-start-7 lg:col-span-3 lg:row-start-3 lg:row-span-1",
-
-  // Band 2 (rows 4–5, 12 cols)
-  "band2-portrait": "lg:col-start-1 lg:col-span-2 lg:row-start-4 lg:row-span-2",
-  "band2-wide": "lg:col-start-3 lg:col-span-5 lg:row-start-4 lg:row-span-2",
-  "band2-top": "lg:col-start-10 lg:col-span-3 lg:row-start-4 lg:row-span-1",
-  "band2-bottom": "lg:col-start-8 lg:col-span-5 lg:row-start-5 lg:row-span-1",
-
-  // Band 3 (rows 6–8, 12 cols)
-  "band3-left": "lg:col-start-1 lg:col-span-4 lg:row-start-6 lg:row-span-2",
-  "band3-feature": "lg:col-start-7 lg:col-span-6 lg:row-start-6 lg:row-span-3",
-  "band3-strip": "lg:col-start-1 lg:col-span-6 lg:row-start-8 lg:row-span-1",
-
-  // Band 4 (rows 9–10, 12 cols)
-  "band4-left": "lg:col-start-1 lg:col-span-3 lg:row-start-9 lg:row-span-2",
-  "band4-mid-top": "lg:col-start-4 lg:col-span-4 lg:row-start-9 lg:row-span-1",
-  "band4-mid-bottom": "lg:col-start-4 lg:col-span-4 lg:row-start-10 lg:row-span-1",
-  "band4-right": "lg:col-start-10 lg:col-span-3 lg:row-start-9 lg:row-span-2",
-
-  // Band 5 (rows 11–12, 12 cols)
-  "band5-panorama": "lg:col-start-1 lg:col-span-7 lg:row-start-11 lg:row-span-2",
-  "band5-top": "lg:col-start-8 lg:col-span-5 lg:row-start-11 lg:row-span-1",
-  "band5-bottom": "lg:col-start-8 lg:col-span-3 lg:row-start-12 lg:row-span-1",
-};
-
-function PlaceholderMotif({
-  motif,
-  color,
-}: {
-  motif?: ArchivePhoto["motif"];
-  color?: string;
-}) {
-  if (!motif || !color) return null;
-
-  if (motif === "quarter-br") {
-    return (
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 right-0 h-[78%] w-[64%] rounded-tl-full"
-        style={{ backgroundColor: color }}
-      />
-    );
-  }
-
-  if (motif === "quarter-tl") {
-    return (
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute left-0 top-0 h-[72%] w-[58%] rounded-br-full"
-        style={{ backgroundColor: color }}
-      />
-    );
-  }
-
-  if (motif === "circle") {
-    return (
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-1/2 aspect-square h-[52%] -translate-x-1/2 -translate-y-1/2 rounded-full"
-        style={{ backgroundColor: color }}
-      />
-    );
-  }
-
-  if (motif === "split-v") {
-    return (
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-y-0 right-0 w-1/3"
-        style={{ backgroundColor: color }}
-      />
-    );
-  }
-
-  return (
-    <div
-      aria-hidden="true"
-      className="pointer-events-none absolute inset-x-0 bottom-0 h-[28%]"
-      style={{ backgroundColor: color }}
-    />
-  );
 }
 
 export default function ArchiveWall({ photos }: ArchiveWallProps) {
@@ -141,7 +53,7 @@ export default function ArchiveWall({ photos }: ArchiveWallProps) {
   return (
     <>
       {/* Uniform Bauhaus archive grid; real photos occupy the same framed slots. */}
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
+      <div className="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-3 sm:gap-4">
         {photos.map((photo, index) => {
           return (
             <button
