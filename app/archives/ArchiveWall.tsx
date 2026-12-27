@@ -52,8 +52,8 @@ export default function ArchiveWall({ photos }: ArchiveWallProps) {
 
   return (
     <>
-      {/* Uniform Bauhaus archive grid; real photos occupy the same framed slots. */}
-      <div className="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-3 sm:gap-4">
+      {/* Responsive masonry: portrait and landscape photos keep their natural formats. */}
+      <div className="columns-2 gap-3 sm:columns-3 sm:gap-4 lg:columns-4">
         {photos.map((photo, index) => {
           return (
             <button
@@ -65,18 +65,23 @@ export default function ArchiveWall({ photos }: ArchiveWallProps) {
                   ? `Open ${photo.caption ?? photo.alt}`
                   : `Preview archive frame ${formatIndex(index)}`
               }
-              className="group relative block aspect-[4/3] w-full overflow-hidden border-[3px] border-black bg-[#a3a3a3] text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a6290d] cursor-pointer"
+              className="group relative mb-3 block w-full break-inside-avoid overflow-hidden border-[3px] border-black bg-[#a3a3a3] text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a6290d] sm:mb-4 cursor-pointer"
             >
               {photo.src ? (
-                <img
-                  src={photo.src}
-                  alt={photo.alt}
-                  loading="lazy"
-                  className="block h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
-                />
+                <>
+                  <img
+                    src={photo.src}
+                    alt={photo.alt}
+                    loading="lazy"
+                    className="block h-auto w-full transition-transform duration-300 group-hover:scale-[1.03]"
+                  />
+                  <span className="absolute left-2.5 top-2 z-10 bg-[#f7f6f2] px-1.5 py-0.5 font-['Inter',sans-serif] text-[10px] font-semibold tracking-[1.6px] text-[#261d11]">
+                    {formatIndex(index)}
+                  </span>
+                </>
               ) : (
                 <div
-                  className="relative h-full w-full"
+                  className="relative aspect-[4/3] h-full w-full"
                   style={{ backgroundColor: "#a3a3a3" }}
                 >
                   <span
