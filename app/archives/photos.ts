@@ -204,4 +204,13 @@ export const archivePhotos: ArchivePhoto[] = [
     placement: "band5-bottom",
     mobileAspect: "aspect-[4/3]",
   },
+  { id: "19", src: "/archives/IMG_4755.jpg", alt: "Archive frame 19", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "20", src: "/archives/IMG-2627-2.jpeg", alt: "Archive frame 20", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "21", src: "/archives/IMG-2638-3.jpeg", alt: "Archive frame 21", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "22", src: "/archives/IMG-2640-2.jpeg", alt: "Archive frame 22", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "23", src: "/archives/IMG-2627.jpeg", alt: "Archive frame 23", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "24", src: "/archives/IMG-2640.jpeg", alt: "Archive frame 24", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "25", src: "/archives/IMG-2638-2.jpeg", alt: "Archive frame 25", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "26", src: "/archives/IMG-6378.jpeg", alt: "Archive frame 26", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "27", src: "/archives/IMG-2566.jpeg", alt: "Archive frame 27", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
 ];
