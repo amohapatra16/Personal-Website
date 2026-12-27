@@ -22,10 +22,11 @@ export default function ArchivesPage() {
         </div>
 
         <div className="flex items-center gap-3">
-          <div
-            aria-hidden="true"
-            className="h-[2px] w-8 bg-[#261d11]"
-          />
+          <div aria-hidden="true" className="flex h-[3px] w-16">
+            <span className="w-1/3 bg-[#a6290d]" />
+            <span className="w-1/3 bg-[#f2b705]" />
+            <span className="w-1/3 bg-[#2f80ed]" />
+          </div>
           <p className="font-['Inter',sans-serif] text-[10px] font-semibold uppercase tracking-[1.6px] text-[#261d11]">
             {String(archivePhotos.length).padStart(2, "0")} FRAMES
           </p>
