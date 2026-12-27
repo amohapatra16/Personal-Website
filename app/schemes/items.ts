@@ -29,6 +29,7 @@ export const projects: SchemeItem[] = [
     title: "Truss",
     description:
       "Keeps design consistent and uniform across your entire repository.",
+    githubUrl: "https://github.com/amohapatra16/Truss",
     accent: "#a6290d",
   },
   {
@@ -36,6 +37,7 @@ export const projects: SchemeItem[] = [
     title: "Ruci",
     description:
       "Curate and organize your taste in one place, across platforms.",
+    githubUrl: "https://github.com/amohapatra16/Ruci",
     accent: "#333333",
   },
   {
@@ -43,6 +45,7 @@ export const projects: SchemeItem[] = [
     title: "Clove",
     description:
       "AI agent that reads developer docs to map one API’s outputs to another’s required inputs, flagging gaps and the hardest requirements.",
+    githubUrl: "https://github.com/amohapatra16/Clove",
     accent: "#2f80ed",
   },
   {
@@ -50,6 +53,7 @@ export const projects: SchemeItem[] = [
     title: "Ace",
     description:
       "Inference AI agent that turns any document into a clean, fineline diagram.",
+    githubUrl: "https://github.com/amohapatra16/Ace",
     accent: "#828282",
   },
 ];
