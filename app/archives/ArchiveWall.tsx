@@ -140,11 +140,9 @@ export default function ArchiveWall({ photos }: ArchiveWallProps) {
 
   return (
     <>
-      {/* 12-column asymmetrical Bauhaus poster photo wall */}
-      <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-12 lg:auto-rows-[132px] xl:auto-rows-[152px]">
+      {/* Uniform Bauhaus archive grid; real photos occupy the same framed slots. */}
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
         {photos.map((photo, index) => {
-          const isLightText = photo.labelTone !== "dark";
-
           return (
             <button
               key={photo.id}
@@ -155,9 +153,7 @@ export default function ArchiveWall({ photos }: ArchiveWallProps) {
                   ? `Open ${photo.caption ?? photo.alt}`
                   : `Preview archive frame ${formatIndex(index)}`
               }
-              className={`group relative block w-full overflow-hidden border-[3px] border-black bg-[#e5e1d6] text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a6290d] cursor-pointer ${
-                desktopPlacementClasses[photo.placement]
-              } ${photo.mobileAspect} lg:aspect-auto lg:h-full`}
+              className="group relative block aspect-[4/3] w-full overflow-hidden border-[3px] border-black bg-[#a3a3a3] text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a6290d] cursor-pointer"
             >
               {photo.src ? (
                 <img
@@ -169,16 +165,10 @@ export default function ArchiveWall({ photos }: ArchiveWallProps) {
               ) : (
                 <div
                   className="relative h-full w-full"
-                  style={{ backgroundColor: photo.color }}
+                  style={{ backgroundColor: "#a3a3a3" }}
                 >
-                  <PlaceholderMotif
-                    motif={photo.motif}
-                    color={photo.motifColor}
-                  />
                   <span
-                    className={`absolute left-2.5 top-2 z-10 font-['Inter',sans-serif] text-[10px] font-semibold tracking-[1.6px] ${
-                      isLightText ? "text-[#f7f6f2]" : "text-[#261d11]"
-                    }`}
+                    className="absolute left-2.5 top-2 z-10 font-['Inter',sans-serif] text-[10px] font-semibold tracking-[1.6px] text-[#261d11]"
                   >
                     {formatIndex(index)}
                   </span>
@@ -200,48 +190,6 @@ export default function ArchiveWall({ photos }: ArchiveWallProps) {
           );
         })}
 
-        {/* Decorative Bauhaus geometric rhythm blocks (desktop poster wall) */}
-        <div
-          aria-hidden="true"
-          className="relative hidden overflow-hidden border-[3px] border-black bg-[#a6290d] lg:col-start-10 lg:col-span-3 lg:row-start-1 lg:row-span-1 lg:block"
-        >
-          <div className="absolute bottom-0 right-0 h-full w-1/2 rounded-tl-full bg-[#f2b705]" />
-          <div className="absolute left-3 top-1/2 h-8 w-8 -translate-y-1/2 rounded-full border-[3px] border-black bg-[#f7f6f2]" />
-        </div>
-
-        <div
-          aria-hidden="true"
-          className="relative hidden overflow-hidden border-[3px] border-black bg-[#f2b705] lg:col-start-8 lg:col-span-2 lg:row-start-4 lg:row-span-1 lg:block"
-        >
-          <div className="absolute left-1/2 top-1/2 aspect-square h-[58%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#261d11]" />
-        </div>
-
-        <div
-          aria-hidden="true"
-          className="relative hidden overflow-hidden border-[3px] border-black bg-[#2f80ed] lg:col-start-5 lg:col-span-2 lg:row-start-6 lg:row-span-2 lg:block"
-        >
-          <div className="absolute inset-x-0 top-0 h-1/2 bg-[#f7f6f2]" />
-          <div className="absolute bottom-0 left-0 aspect-square w-full rounded-tr-full bg-[#a6290d]" />
-        </div>
-
-        <div
-          aria-hidden="true"
-          className="relative hidden overflow-hidden border-[3px] border-black bg-[#261d11] lg:col-start-8 lg:col-span-2 lg:row-start-9 lg:row-span-2 lg:flex lg:flex-col"
-        >
-          <div className="flex-1 border-b-[3px] border-black bg-[#f7f6f2]" />
-          <div className="h-[34%] border-b-[3px] border-black bg-[#f2b705]" />
-          <div className="h-[24%] bg-[#a6290d]" />
-        </div>
-
-        <div
-          aria-hidden="true"
-          className="relative hidden overflow-hidden border-[3px] border-black bg-[#f7f6f2] lg:col-start-11 lg:col-span-2 lg:row-start-12 lg:row-span-1 lg:grid lg:grid-cols-2"
-        >
-          <div className="border-r-[3px] border-black bg-[#a6290d]" />
-          <div className="relative bg-[#f2b705]">
-            <div className="absolute bottom-0 left-0 h-2/3 w-full rounded-tl-full bg-[#2f80ed]" />
-          </div>
-        </div>
       </div>
 
       {/* Bauhaus lightbox viewer */}
@@ -302,18 +250,10 @@ export default function ArchiveWall({ photos }: ArchiveWallProps) {
               ) : (
                 <div
                   className="relative flex aspect-[4/3] max-h-[70vh] w-full max-w-[600px] items-center justify-center overflow-hidden border-[3px] border-black"
-                  style={{ backgroundColor: activePhoto.color }}
+                  style={{ backgroundColor: "#a3a3a3" }}
                 >
-                  <PlaceholderMotif
-                    motif={activePhoto.motif}
-                    color={activePhoto.motifColor}
-                  />
                   <span
-                    className={`relative z-10 font-['Archivo',sans-serif] text-6xl font-black tracking-tight ${
-                      activePhoto.labelTone === "dark"
-                        ? "text-[#261d11]"
-                        : "text-[#f7f6f2]"
-                    }`}
+                    className="relative z-10 font-['Archivo',sans-serif] text-6xl font-black tracking-tight text-[#261d11]"
                   >
                     {formatIndex(activeIndex)}
                   </span>
