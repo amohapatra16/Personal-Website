@@ -62,4 +62,7 @@ export const archivePhotos: ArchivePhoto[] = [
   { id: "15", src: "/archives/IMG-9386.jpeg", alt: "Archive frame 15", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
   { id: "16", src: "/archives/IMG-9355.jpeg", alt: "Archive frame 16", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
   { id: "17", src: "/archives/IMG-9410-2.jpeg", alt: "Archive frame 17", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "18", src: "/archives/IMG-6589.jpeg", alt: "Archive frame 18", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "19", src: "/archives/IMG-9017.jpeg", alt: "Archive frame 19", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
+  { id: "20", src: "/archives/IMG-8937.jpeg", alt: "Archive frame 20", color: "#a3a3a3", placement: "band5-bottom", mobileAspect: "aspect-[4/3]" },
 ];
