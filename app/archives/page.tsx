@@ -22,12 +22,10 @@ export default function ArchivesPage() {
         </div>
 
         <div className="flex items-center gap-3">
-          {/* Bauhaus primary triad bar */}
-          <div aria-hidden="true" className="flex items-center">
-            <span className="h-3.5 w-6 border-[2px] border-black bg-[#a6290d]" />
-            <span className="-ml-[2px] h-3.5 w-6 border-[2px] border-black bg-[#f2b705]" />
-            <span className="-ml-[2px] h-3.5 w-4 border-[2px] border-black bg-[#2f80ed]" />
-          </div>
+          <div
+            aria-hidden="true"
+            className="h-[2px] w-8 bg-[#261d11]"
+          />
           <p className="font-['Inter',sans-serif] text-[10px] font-semibold uppercase tracking-[1.6px] text-[#261d11]">
             {String(archivePhotos.length).padStart(2, "0")} FRAMES
           </p>
