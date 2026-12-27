@@ -1,25 +1,34 @@
 import Link from "next/link";
+import ArchitecturalRule from "@/components/ArchitecturalRule";
 import { posts } from "./posts";
 
 export default function WritingPage() {
   return (
     <section
       aria-labelledby="writing-title"
-      className="box-border w-full border-[3px] border-black bg-[#f7f6f2] px-6 py-8 sm:px-10 lg:-ml-[6px] lg:-mt-[39px] lg:w-[calc(100vw-507px)] lg:max-w-[957px] lg:px-[61px] lg:pb-[40px] lg:pt-[40px]"
+      className="w-full max-w-[957px] pb-24 lg:-mt-[39px]"
     >
-      <header>
-        <h1
-          id="writing-title"
-          className="font-['Archivo',sans-serif] text-[24px] font-extrabold leading-[1.45] text-[#211f1a]"
-        >
-          WRITING
-        </h1>
-        <p className="font-['Archivo',sans-serif] text-[14px] font-medium leading-[20px] text-[#211f1a]/65">
+      <header className="flex flex-wrap items-end justify-between gap-4 pb-4">
+        <div className="space-y-2">
+          <span className="block font-['Inter',sans-serif] text-[9px] font-semibold uppercase tracking-[1.6px] text-[#a6290d]">
+            INDEX / 03
+          </span>
+          <h1
+            id="writing-title"
+            className="font-['Archivo',sans-serif] text-4xl font-black leading-none tracking-tight text-[#261d11] sm:text-5xl"
+          >
+            WRITING
+          </h1>
+        </div>
+
+        <p className="font-['Inter',sans-serif] text-[10px] font-semibold uppercase tracking-[1.6px] text-[#666159]">
           Selected stories &amp; essays
         </p>
       </header>
 
-      <div className="mt-8 grid grid-cols-1 gap-x-10 gap-y-12 sm:grid-cols-2 lg:mt-[43px] lg:grid-cols-3 lg:gap-y-[85px]">
+      <ArchitecturalRule className="mb-10" />
+
+      <div className="grid grid-cols-1 gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-y-[85px]">
         {posts.map((post) => (
           <Link
             key={post.slug}

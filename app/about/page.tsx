@@ -50,8 +50,7 @@ export default function AboutPage() {
         <p className="mb-[30px]">
           In an age that prioritizes output over taste, I care deeply about
           craftsmanship. Experience is fundamentally shaped by the pillars of
-          design and intentionality. I believe that speed should not be a
-          trade-off. The work should be personal.
+          design and intentionality. I believe the work should be personal.
         </p>
         <p className="mb-[30px]">
           I’ve grown up across Toronto, Hyderabad, New Orleans and Montréal.
