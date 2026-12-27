@@ -214,16 +214,16 @@ export default function SchemesPage() {
           </h1>
         </div>
 
-        <nav aria-label="Schemes sections" className="flex items-center gap-5">
+        <nav aria-label="Schemes sections" className="flex items-center gap-3">
           <a
             href="#projects"
-            className="font-['Inter',sans-serif] text-[10px] font-semibold uppercase tracking-[1.4px] text-[#261d11] underline decoration-[#a6290d] decoration-2 underline-offset-4 transition-colors hover:text-[#a6290d]"
+            className="font-['Inter',sans-serif] text-[9px] font-semibold uppercase tracking-[0.8px] text-[#261d11] underline decoration-[#a6290d] decoration-2 underline-offset-4 transition-colors hover:text-[#a6290d]"
           >
             01 Projects
           </a>
           <a
             href="#miscellaneous"
-            className="font-['Inter',sans-serif] text-[10px] font-semibold uppercase tracking-[1.4px] text-[#261d11] underline decoration-[#f2b705] decoration-2 underline-offset-4 transition-colors hover:text-[#a6290d]"
+            className="font-['Inter',sans-serif] text-[9px] font-semibold uppercase tracking-[0.8px] text-[#261d11] underline decoration-[#f2b705] decoration-2 underline-offset-4 transition-colors hover:text-[#a6290d]"
           >
             02 Miscellaneous
           </a>
