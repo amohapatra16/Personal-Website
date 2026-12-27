@@ -73,8 +73,8 @@ export const miscellaneous: MiscItem[] = [
   {
     id: "02",
     slug: "misc-02",
-    title: "Misc 02",
-    description: "Tinkering here… more to come.",
+    title: "The Starlight Coast Express",
+    description: "28 hours from SF to Seattle",
     accent: "#333333",
   },
   {
