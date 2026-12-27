@@ -42,7 +42,7 @@ export interface ArchivePhoto {
 
 /**
  * Add your photos to `public/archives/` and reference them here via `src: "/archives/filename.jpg"`.
- * Each photo fills its framed Bauhaus poster slot using `object-cover` and opens full-size in the lightbox.
+ * Each photo keeps its natural dimensions in the masonry and opens full-size in the lightbox.
  */
 export const archivePhotos: ArchivePhoto[] = [
   { id: "01", src: "/archives/P1030451.JPG", alt: "Archive frame 01", color: "#a3a3a3", placement: "band1-feature", mobileAspect: "aspect-[4/3]" },

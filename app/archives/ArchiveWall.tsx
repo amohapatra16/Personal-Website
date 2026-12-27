@@ -73,7 +73,7 @@ export default function ArchiveWall({ photos }: ArchiveWallProps) {
                     src={photo.src}
                     alt={photo.alt}
                     loading="lazy"
-                    className="block h-auto w-full transition-transform duration-300 group-hover:scale-[1.03]"
+                    className="block h-auto w-full object-contain"
                   />
                   <span className="absolute left-2.5 top-2 z-10 bg-[#f7f6f2] px-1.5 py-0.5 font-['Inter',sans-serif] text-[10px] font-semibold tracking-[1.6px] text-[#261d11]">
                     {formatIndex(index)}
